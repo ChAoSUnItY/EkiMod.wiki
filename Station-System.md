@@ -13,7 +13,7 @@ Station system provides player a brand new experience of making a realistic rail
 * Lines (Lines that pass through this station) _(Optional)_  
 * Operator (Companies or players that maintain this station) _(Optional)_  
 ### JsonFormat  
-Files can be edited except when your server is running, also, files don't save when the game crashed or the game accidentally close.
+Files can be edited except when your server is running, also, files don't save when the game crashed or the game accidentally close. You can use `/saveSta` to force saving the station manually.  
 ```json
 {
     "name": "Forest Valley Station",
