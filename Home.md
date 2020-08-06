@@ -2,7 +2,7 @@
 ***
 ## Category 分類
 * Station System 車站系統  
-[English]  
+[English](https://github.com/ChAoSUnItY/EkiMod/wiki/Station-System)  
 [繁體中文] <br>
 * Ticket System 車票系統  
 [English]  
