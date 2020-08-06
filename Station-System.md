@@ -11,10 +11,9 @@ Station system provides player a brand new experience of making a realistic rail
 * Name (Yes, it's station's name)  
 * Pos (Position of the block)  
 * Lines (Lines that pass through this station) _(Optional)_  
-* Operator (Company or people that maintain this station) _(Optional)_  
-These elements will use in these gadgets or blocks so you'll get a more clear list of "stations". See Establishment.
+* Operator (Companies or players that maintain this station) _(Optional)_  
 ### JsonFormat  
-Files can be edited except when your server is running, also, files don't save when the game crashed or the
+Files can be edited except when your server is running, also, files don't save when the game crashed or the game accidentally close.
 ```json
 {
     "name": "Forest Valley Station",
