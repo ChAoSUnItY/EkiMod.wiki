@@ -1,6 +1,6 @@
-- [Summary](##Summary)  
-   - [JsonFormat](###JsonFormat)  
-- [Establishment](##Establishment)  
+- [Summary](#Summary)  
+   - [JsonFormat](#JsonFormat)  
+- [Establishment](#Establishment)  
 
 ## Summary
 Station system provides player a brand new experience of making a realistic railway system. It is store at world's save file (./[world name]/eki-stations/[station name with postition].json). In current version's json format, it has:  
