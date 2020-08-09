@@ -10,8 +10,8 @@
 Station system provides player a brand new experience of making a realistic railway system. It is store at world's save file (`./[world name]/eki-stations/[station name with postition].json`). In current version's json format, it has:  
 * Name (Yes, it's station's name)  
 * Pos (Position of the block)  
-* Lines (Lines that pass through this station) _(Optional)_  
-* Operator (Companies or players that maintain this station) _(Optional)_  
+* Operator (Companies or players that maintain this station)  
+* Level (Station level, Based on TRA station level system. See wiki for more information)  
 ### JsonFormat  
 ```Files can be edited except when your server is running, also, files don't save when the game crashed or the game accidentally close. You can use /saveSta to force saving the station manually.```  
 ```json
