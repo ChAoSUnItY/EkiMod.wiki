@@ -20,10 +20,8 @@ Station system provides player a brand new experience of making a realistic rail
     "x": -280,
     "y": 68,
     "z": 99,
-    "lines": [
-        "Purpur Line"
-    ],
-    "operator": "Highland Railway"
+    "operator": "Highland Railway",
+    "level": 1
 }
 ```
 ## Establishment  
