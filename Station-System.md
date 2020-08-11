@@ -25,7 +25,7 @@ Station system provides player a brand new experience of making a realistic rail
 }
 ```
 ## Establishment  
-<img align="right" width="400" height="400" src="https://user-images.githubusercontent.com/43753315/89524052-74e0ef80-d816-11ea-8ed5-9dd1abf7aac6.PNG">
+<img align="right" width="300" height="300" src="https://user-images.githubusercontent.com/43753315/89524052-74e0ef80-d816-11ea-8ed5-9dd1abf7aac6.PNG">
 To create a valid station, you'll need to place an anchor block for your station. Once placed, right-click the anchor, it'll open a GUI like the picture on the left. There are two parts in it, the description part and customize part. In customize part, once you done typing your station name in the text field, click "Confirmed" button, and it'll create a station. 
  
 ## Benefits  
